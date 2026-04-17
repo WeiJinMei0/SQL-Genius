@@ -1,0 +1,7 @@
+Flask
+Flask-Session
+python-dotenv
+langchain-openai
+langchain-community
+SQLAlchemy
+PyMySQL
