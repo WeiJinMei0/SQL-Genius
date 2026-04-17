@@ -38,11 +38,6 @@ python app.py
 
 浏览器访问：`http://127.0.0.1:5000`
 
-## 重要安全说明（上传 GitHub 前必读）
-- **不要提交 `.env`**（里面可能有真实 Key）。本仓库已通过 `.gitignore` 忽略。
-- **不要把真实数据库密码写进代码**：本项目已将默认数据库信息改为从环境变量读取，或在页面里配置连接。
-- `flask_session/` 为运行时会话目录，已忽略，不应提交。
-
 ## 配置项说明（`.env`）
 - `FLASK_SECRET_KEY`: Flask session 加密密钥（建议设置）
 - `BASE_URL`: OpenAI 兼容接口 base url（例如 `https://api.openai.com/v1` 或代理）
